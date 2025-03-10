@@ -1,4 +1,7 @@
 Welcome to the ex250310_first wiki!
+
+[네이버~](https://www.naver.com)
+
 ***
 
 ## 1. 연습 제목 1
@@ -8,3 +11,11 @@ Welcome to the ex250310_first wiki!
 ## 2. 연습 제목 2
 * 태그1
 * 태그2
+
+```c
+#include <stdio.h>
+int main()
+{
+ return 0;
+}
+```
